@@ -1,0 +1,7 @@
+langchain
+langchain-ollama
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-community
+bs4
