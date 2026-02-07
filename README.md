@@ -1,6 +1,6 @@
-# Langchain basics with semantic search
+# Langchain RAG
 
-This repository contains code using LangChain and other tools. Its use is educational only. The goal is to experiment with the API and learn the basics of semantic search.
+This repository contains code using LangChain and other tools. Its use is educational only. The goal is to create a very simple RAG system using Langchain.
 
 
 ## Requirements
