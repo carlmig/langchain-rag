@@ -205,3 +205,8 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+chroma_db/chroma.sqlite3
+chroma_db/0776fa12-1261-4229-8cec-64c836efbba6/data_level0.bin
+chroma_db/0776fa12-1261-4229-8cec-64c836efbba6/header.bin
+chroma_db/0776fa12-1261-4229-8cec-64c836efbba6/length.bin
+chroma_db/0776fa12-1261-4229-8cec-64c836efbba6/link_lists.bin

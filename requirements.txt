@@ -5,3 +5,6 @@ langchain-core
 langchain-text-splitters
 langchain-community
 bs4
+langchain-chroma
+chromadb
+rank-bm25
